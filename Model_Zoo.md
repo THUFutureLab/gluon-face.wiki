@@ -26,5 +26,4 @@ Reference:
 1. Github有些[projects](https://github.com/qidiso/mobilefacenet-V2) train 到了更高的水平,但是用了512的embedding_size,相比而言我们比较的都是完全按照原paper 128 的embedding_size设置的结果,模型大小只有4.1M,
 2. 有资源的小伙伴可以利用我们的script进行各样的尝试,如果得到更好的结果可以提pr把结果提交给我们,也欢迎进行讨论.
 3. 我们的Pre-trained model是经过L2正则化的,也就是说输出直接是是cos(theta).
-4. 说实话感觉paper精度写的太高了,我们没有完全用insightface的setting去跑而使用了一些更新的优化方法,才能勉强到跑paper水平,而且agedb还没到,不喜勿喷吧.
-5. Resnet50的model还的等等batch_size跑不到512(8块2080ti跑不动,**穷的真实**),有点头疼,但愿能顺利吧.
+4. 说实话感觉paper精度写的太高了,我们没有完全用insightface的setting去跑而使用了一些更新的优化方法,才能勉强到跑paper水平,而且agedb还没到.
