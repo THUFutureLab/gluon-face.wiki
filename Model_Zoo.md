@@ -11,7 +11,7 @@ Reference:
 2. Insightface [result](https://github.com/deepinsight/insightface/issues/214).
 3. Mobilefacenets [papers](https://arxiv.org/pdf/1804.07573.pdf).(No open project)
 
-#### Detials
+#### Details
 |Flip|False|True|
 |:---|:---:|:---:|
 |lfw:| 0.995500+-0.003337|**0.995667+-0.003432**|
