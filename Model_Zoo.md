@@ -6,6 +6,7 @@
 |LFW:| **99.56**|99.50|99.55|
 |CFP_FP:| **92.98**|88.94|-|
 | AgeDB30:|95.86|95.91|**96.07**|
+
 Reference:
 1. Our [code](https://github.com/THUFutureLab/gluon-face) train [script](https://github.com/THUFutureLab/gluon-face/blob/master/scripts/mobilefacenet-arcface.sh) and log/model([Baidu:y5zh](https://pan.baidu.com/s/13Diy2jS1rkbWEZuQ5J8wjg), [Google Drive](https://drive.google.com/file/d/1RXXb19GhjX04ZjmYhsFW1CSMpRyU9CiP/view?usp=sharing)).
 2. Insightface [result](https://github.com/deepinsight/insightface/issues/214).
