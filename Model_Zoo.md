@@ -23,8 +23,7 @@ Reference:
 |cfp_ff:|**0.995571+-0.002744**|0.944868+-0.037657|
 |vgg2_fp:|0.920600+-0.010920|0.940581+-0.032677|
 
-#### 几点说明
-1. Github有些[projects](https://github.com/qidiso/mobilefacenet-V2) train 到了更高的水平,但是用了512的embedding_size,相比而言我们比较的都是完全按照原paper 128 的embedding_size设置的结果,模型大小只有4.1M,
-2. 有资源的小伙伴可以利用我们的script进行各样的尝试,如果得到更好的结果可以提pr把结果提交给我们,也欢迎进行讨论.
-3. 我们的Pre-trained model是经过L2正则化的,也就是说输出直接是是cos(theta).
-4. 说实话感觉paper精度写的太高了,我们没有完全用insightface的setting去跑而使用了一些更新的优化方法,才能勉强到跑paper水平,而且agedb还没到.
+#### Information
+1. Github has some [projects](https://github.com/qidiso/mobilefacenet-V2) train to a high level, but with embedding_size of 512,compare with them we use embedding_size of 128 which origin paper proposed, model size is only 4.1M.
+2. Welcome to use our train script to do more exploration, and if you get better results you could make a pr to us.
+3. we Pre-trained model through L2-Regularization, output is cos(theta).
