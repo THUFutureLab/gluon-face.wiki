@@ -26,4 +26,4 @@ Reference:
 #### Information
 1. Github has some [projects](https://github.com/qidiso/mobilefacenet-V2) train to a high level, but with embedding_size of 512,compare with them we use embedding_size of 128 which origin paper proposed, model size is only 4.1M.
 2. Welcome to use our train script to do more exploration, and if you get better results you could make a pr to us.
-3. we Pre-trained model through L2-Regularization, output is cos(theta).
+3. We Pre-trained model through L2-Regularization, output is cos(theta).
